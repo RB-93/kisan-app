@@ -1,0 +1,39 @@
+{
+  "app_update": {
+    "android": {
+      "force_update_needed": true,
+      "force_update_version_code": 366
+    },
+    "ios": {
+      "force_update_needed": true,
+      "force_update_version_code": 119
+    }
+  },
+  "kisan_exhibition": {
+    "event_code": "KISANDEC22",
+    "home_tile_url_link": "",
+    "video_english": "",
+    "video_hindi": "",
+    "video_marathi": "",
+    "play_event_video": "true",
+    "is_show_subscription": false,
+    "homescreen_slider_timer": 7,
+    "show_event_my_ticket_btn": false,
+    "conference-tickets-sold-out": false,
+    "send-meeting-request-popup-display": true
+  },
+  "paywall": {
+    "paywall": 2
+  },
+  "whatsapp": {
+    "consent_reminder_days": 8
+  },
+  "meeting_request_user_interest": [
+    "Buy Agri produce",
+    "Sell Agri produce",
+    "Post Harvest Services",
+    "Finance",
+    "Technology provider",
+    "Other"
+  ]
+}

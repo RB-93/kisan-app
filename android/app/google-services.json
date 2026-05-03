@@ -1,0 +1,167 @@
+{
+  "project_info": {
+    "project_number": "799381838308",
+    "firebase_url": "https://kisanchattesting.firebaseio.com",
+    "project_id": "kisanchattesting",
+    "storage_bucket": "kisanchattesting.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799381838308:android:7845b31941e51c59b80ff1",
+        "android_client_info": {
+          "package_name": "com.kisan.samvaad.test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "799381838308-1rp2kpjg361tbqjlhe234ok0fqd9vs4d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "6430b6398d0911afb1981c7926621026495037bb"
+          }
+        },
+        {
+          "client_id": "799381838308-349mrefuftlrpqjrc3mc27fq7r7ainmi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "327ad413fa4decaf8bf11f4d5ea05f65aa588172"
+          }
+        },
+        {
+          "client_id": "799381838308-4kt5tp31jf6j420n3aoe69q1u3ikkhci.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "1269e41790a64cc0a584515d106bbfae318f5e8a"
+          }
+        },
+        {
+          "client_id": "799381838308-4mvvrkib15a99jgcplkj0h9k4cpu6g3p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "6d7dbf58af14dfe0e1c605988d6b5701c6aac069"
+          }
+        },
+        {
+          "client_id": "799381838308-6t64d7hm1de9kkfktn1ms19cvdt6g60o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "efba4d87c7d1345306eb9b71b3abe6a0f90462e3"
+          }
+        },
+        {
+          "client_id": "799381838308-89uok9bd3nb9cnr50384u6cr6hd2bqji.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "daa1b3856a0b5422988f69b88f4b171b475429b7"
+          }
+        },
+        {
+          "client_id": "799381838308-arpu16t4ecojpec9t7f8b1ouvcp13u0e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "1dea10e098b0cad9a33c4d3c6bb08b7eecee86ae"
+          }
+        },
+        {
+          "client_id": "799381838308-atjo5rk36gj6co02cpgk2cpk8pureqv6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "233f7e0d60ae7fbfc8abdcfaf7e0a923a6c6966d"
+          }
+        },
+        {
+          "client_id": "799381838308-brggtu4n17qpvh1qhp6ck551cj8jk9c1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "de13653693a65c488336b2f4639d8f20aa4fd4f6"
+          }
+        },
+        {
+          "client_id": "799381838308-ce1dutqj1arppuo8o8dtm0rh1gd83j6c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "0ebb63312608d4f235c6469aec0a25937976189a"
+          }
+        },
+        {
+          "client_id": "799381838308-cv1mqntbip4k7hboje1crkdlbi21oq58.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "71d346ae3873cf8c85e4a5554524750276a4c705"
+          }
+        },
+        {
+          "client_id": "799381838308-enkmu8dogeapb2es5oduk26jtvk14bqi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "d538b0ae7e520915220bed3a7bf23488c683a6e1"
+          }
+        },
+        {
+          "client_id": "799381838308-k2f424dmik8f4mbkphhh4jer9sf2m62d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "f859724530a6f8026f5c166322322f4a2dba04c5"
+          }
+        },
+        {
+          "client_id": "799381838308-td22f64jl63ilkf2f5ag793c1l8f6khr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "042d6a2c397a16837e6d7805d594f194d2558e50"
+          }
+        },
+        {
+          "client_id": "799381838308-uu343u038hll5m66je9tf7a7p9ubl0lk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kisan.samvaad.test",
+            "certificate_hash": "bac9cf32b354a9164343ab5d1df80ddb5962c9f5"
+          }
+        },
+        {
+          "client_id": "799381838308-793a3trdgdo34osbfcnpk53aqasc6nhr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ5NIv27HolUIFTJ4opdGBIUcpZnbcDyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "799381838308-793a3trdgdo34osbfcnpk53aqasc6nhr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "799381838308-5qgs2rcpa6n0i6a63rj589i61u52f9sp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kisan.samvaad"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
